@@ -29,8 +29,8 @@ x= list(range(len(l3)))
 depth = [item[2][0] for item in l2]
 time = [item[-1] for item in l2]
 
-plt.plot(x, time)
 plt.plot(x, depth)
+plt.plot(x, time)
 
 comb = [2,1]
 
