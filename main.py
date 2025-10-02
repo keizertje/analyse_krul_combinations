@@ -40,7 +40,7 @@ for i, item in enumerate(l2):
     if item[2][1:3] > comb:
         comb = item[2][1:3]
         plt.annotate(
-            "Hier!",                 # bijschrift
+            str(comb),                 # bijschrift
             xy=(i, item[-1]+highest//100),              # punt waar de pijl naartoe wijst
             xytext=(i, item[-1]+highest//100+1),        # start van de tekst (en pijl vandaan)
             arrowprops=dict(arrowstyle="->", color="red")
