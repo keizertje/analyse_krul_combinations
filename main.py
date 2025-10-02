@@ -28,4 +28,4 @@ l3 = [(i, item[2][0], item[-1]) for i, item in enumerate(l2)]
 plt.plot(list(range(len(l3))), [item[1] for item in l3])
 plt.plot(list(range(len(l3))), [item[2] for item in l3])
 
-plt.show()
+plt.savefig('out.png')
